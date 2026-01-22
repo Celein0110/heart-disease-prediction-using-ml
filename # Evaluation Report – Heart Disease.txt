@@ -1,0 +1,39 @@
+# Evaluation Report – Heart Disease Prediction Model
+
+## Model Used
+Logistic Regression
+
+## Dataset
+Heart Disease Dataset
+
+## Train-Test Split
+- Training Data: 80%
+- Testing Data: 20%
+
+## Evaluation Metrics
+
+### Accuracy
+Accuracy measures the overall correctness of the model by calculating the proportion of correctly predicted instances out of the total instances.
+
+### Precision
+Precision indicates how many of the predicted positive cases are actually positive. It is important when the cost of false positives is high.
+
+### Recall
+Recall measures the model’s ability to correctly identify all actual positive cases. It is important when missing a positive case is costly.
+
+### Confusion Matrix
+The confusion matrix provides a detailed breakdown of:
+- True Positives
+- True Negatives
+- False Positives
+- False Negatives  
+
+It helps in understanding where the model is making correct and incorrect predictions.
+
+## Observations
+- The Logistic Regression model performs reasonably well on the test data.
+- The model shows balanced performance between precision and recall.
+- The evaluation metrics indicate that the model is suitable as a baseline classifier.
+
+## Conclusion
+This evaluation demonstrates the effectiveness of Logistic Regression for binary classification problems and highlights the importance of evaluation metrics in assessing model performance.
